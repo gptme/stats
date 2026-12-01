@@ -21,25 +21,25 @@ Embed the star chart elsewhere with:
 ## Latest numbers
 
 <!-- stats:start -->
-_Latest snapshot: 2026-11-30 (UTC). Machine-readable: [`data/summary.json`](data/summary.json)._
+_Latest snapshot: 2026-12-01 (UTC). Machine-readable: [`data/summary.json`](data/summary.json)._
 
 | Metric | Value |
 |---|---:|
 | GitHub stars | 4,498 |
-| Stars gained, last 7 days | 6 |
-| Stars gained, previous 7 days | 10 |
+| Stars gained, last 7 days | 5 |
+| Stars gained, previous 7 days | 7 |
 | Stars gained, last 30 days | 31 |
-| Forks | 489 |
+| Forks | 494 |
 | Watchers | 39 |
-| Contributors | 77 |
-| Open issues | 58 |
-| Open pull requests | 59 |
-| Release asset downloads (gptme/gptme) | 12,456 |
+| Contributors | 79 |
+| Open issues | 60 |
+| Open pull requests | 38 |
+| Release asset downloads (gptme/gptme) | 12,592 |
 | Release asset downloads (gptme/gptme-tauri) | 118 |
-| PyPI downloads, 2026-11-29 | 947 |
-| PyPI downloads, last 7 days | 5,530 |
-| PyPI downloads, last 30 days | 22,552 |
-| PyPI downloads tracked since 2026-03-17 | 252,252 |
+| PyPI downloads, 2026-11-30 | 831 |
+| PyPI downloads, last 7 days | 5,455 |
+| PyPI downloads, last 30 days | 23,072 |
+| PyPI downloads tracked since 2026-03-17 | 253,083 |
 
 ![GitHub release downloads](charts/downloads.svg)
 <!-- stats:end -->
