@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "source": "https://github.com/gptme/stats",
   "repo": "gptme/gptme",
-  "stars": 4502,
-  "stars_last_7d": 7,
-  "stars_prev_7d": 7,
-  "stars_last_30d": 33,
+  "stars": 4503,
+  "stars_last_7d": 5,
+  "stars_prev_7d": 9,
+  "stars_last_30d": 34,
   "forks": 497,
   "watchers": 39,
-  "open_issues": 67,
-  "open_prs": 45,
+  "open_issues": 46,
+  "open_prs": 38,
   "contributors": 81,
-  "release_downloads": 12768,
+  "release_downloads": 12876,
   "tauri_release_downloads": 120,
   "pypi": {
     "package": "gptme",
     "last_day": {
-      "date": "2026-12-02",
-      "downloads": 828
+      "date": "2026-12-03",
+      "downloads": 715
     },
-    "last_7d": 4978,
-    "last_30d": 23568,
-    "tracked_total": 254711,
+    "last_7d": 4819,
+    "last_30d": 23261,
+    "tracked_total": 255426,
     "tracked_since": "2026-03-17"
   }
 }
