@@ -8,20 +8,20 @@
   "stars_last_30d": 28,
   "forks": 515,
   "watchers": 39,
-  "open_issues": 92,
-  "open_prs": 105,
+  "open_issues": 91,
+  "open_prs": 106,
   "contributors": 83,
-  "release_downloads": 14618,
+  "release_downloads": 14680,
   "tauri_release_downloads": 126,
   "pypi": {
     "package": "gptme",
     "last_day": {
-      "date": "2026-12-14",
-      "downloads": 807
+      "date": "2026-12-15",
+      "downloads": 982
     },
-    "last_7d": 4599,
-    "last_30d": 20935,
-    "tracked_total": 262210,
+    "last_7d": 4980,
+    "last_30d": 20964,
+    "tracked_total": 263192,
     "tracked_since": "2026-03-17"
   }
 }

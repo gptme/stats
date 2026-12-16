@@ -32,14 +32,14 @@ _Latest snapshot: 2026-12-16 (UTC). Machine-readable: [`data/summary.json`](data
 | Forks | 515 |
 | Watchers | 39 |
 | Contributors | 83 |
-| Open issues | 92 |
-| Open pull requests | 105 |
-| Release asset downloads (gptme/gptme) | 14,618 |
+| Open issues | 91 |
+| Open pull requests | 106 |
+| Release asset downloads (gptme/gptme) | 14,680 |
 | Release asset downloads (gptme/gptme-tauri) | 126 |
-| PyPI downloads, 2026-12-14 | 807 |
-| PyPI downloads, last 7 days | 4,599 |
-| PyPI downloads, last 30 days | 20,935 |
-| PyPI downloads tracked since 2026-03-17 | 262,210 |
+| PyPI downloads, 2026-12-15 | 982 |
+| PyPI downloads, last 7 days | 4,980 |
+| PyPI downloads, last 30 days | 20,964 |
+| PyPI downloads tracked since 2026-03-17 | 263,192 |
 
 ![GitHub release downloads](charts/downloads.svg)
 <!-- stats:end -->
